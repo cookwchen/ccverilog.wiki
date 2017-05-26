@@ -1,0 +1,7 @@
+Welcome to the ccverilog wiki!
+
+CCVerilog Cook's Configurable Verilog.
+
+The feature:
+* Specific parameter
+* generate 
